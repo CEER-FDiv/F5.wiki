@@ -15,3 +15,13 @@ A PAINTING CONTRACTOR NEEDS A DEVICE WHICH WILL HELP THE MANNUAL PAINTER TO PAIN
 |08|Should the machine have inbuilt battery?|Yes,machine should have in built battery.|Yes|--|--|
 |09|Do you need any other a features in the device?|We need a pleasant music while painting.|--|Yes|--|
 |10|Will the client requires any additional accessories ?|Yes the client requires accessories like safety jacket.|Yes|--|--|
+|11|What is the average height of the wall?|We need a device to paint tall buildings max of 10 floors.|--|--|Yes|
+|!2|Which machine should be preferrably used for the machine body?|Fibre|Yes|--|--|
+|13|How much should the machine weight?|4-6kg|--|--|Yes|
+|14|Which energy does machine require to operate?|Electrical energy.|Yes|--|--|
+!15|How much duration do you need the machine to work?|40-60minutes.|--|--|Yes|
+|16|Is the machine used in indoor or outdoor purpose?|Outdoor purpose.|Yes|--|--|
+|17|Do you want indication feature of machine ON or OFF?|Yes we need indication.|--|Yes|--|
+|18|Should the machine have speed control slide to adjust the speed?|Yes we need.|--|Yes|--|
+|19|Should it be user friendly?|Yes.|yes|--|--|
+|20|Are there any color specifications?|No|Yes|--|--|
