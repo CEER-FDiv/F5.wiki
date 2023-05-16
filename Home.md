@@ -1,1 +1,1 @@
-## WALL PAINTING MACHINE
+## Semi-automatic wall painting machine
