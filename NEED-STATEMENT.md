@@ -38,3 +38,6 @@ A PAINTING CONTRACTOR NEEDS A DEVICE WHICH WILL HELP THE MANNUAL PAINTER TO PAIN
 |04|Coverage of area|The machine should paint 1 floor within 45 min.|
 |05|Material to be used| Materials used to build, must be non rustable and light weight.|
 
+
+#1.3 IDENTIFYING 
+
