@@ -1,4 +1,4 @@
-#NEED STATEMENT:
+# #NEED STATEMENT:
 
 A PAINTING CONTRACTOR NEEDS A DEVICE WHICH WILL HELP THE MANNUAL PAINTER TO PAINT THE WALLS OF TALL BUILDING FROM OUTSIDE TO AVOID THE RISK OF ACCIDENTS.
 
@@ -26,5 +26,13 @@ A PAINTING CONTRACTOR NEEDS A DEVICE WHICH WILL HELP THE MANNUAL PAINTER TO PAIN
 |19|Should it be user friendly?|Yes.|yes|--|--|
 |20|Are there any color specifications?|No|Yes|--|--|
 
+#Table 2:Obseravtion from literature survey.
 
+|Sl.no|Observation from survey|Requirements|
+|-----|-----------------------|------------|
+|01|Weight of machine|It should be easy to carry and transportable|
+|02|No of operation|The machine should work fine for longer duration.|
+|03|Cost|Machine should be built with minimum budget of 3500.|
+|04|Coverage of area|The machine should paint 1 floor within 45 min.|
+|05|Material to be used| Materials used to build, must be non rustable and light weight.|
 
