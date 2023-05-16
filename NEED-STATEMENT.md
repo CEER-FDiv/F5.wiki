@@ -26,6 +26,8 @@ A PAINTING CONTRACTOR NEEDS A DEVICE WHICH WILL HELP THE MANNUAL PAINTER TO PAIN
 |19|Should it be user friendly?|Yes.|yes|--|--|
 |20|Are there any color specifications?|No|Yes|--|--|
 
+
+# 1.2 BASIC SURVEY AND REQUIREMENTS
 #Table 2:Obseravtion from literature survey.
 
 |Sl.no|Observation from survey|Requirements|
