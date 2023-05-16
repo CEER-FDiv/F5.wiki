@@ -25,3 +25,6 @@ A PAINTING CONTRACTOR NEEDS A DEVICE WHICH WILL HELP THE MANNUAL PAINTER TO PAIN
 |18|Should the machine have speed control slide to adjust the speed?|Yes we need.|--|Yes|--|
 |19|Should it be user friendly?|Yes.|yes|--|--|
 |20|Are there any color specifications?|No|Yes|--|--|
+
+
+
