@@ -2,7 +2,7 @@
 
 A PAINTING CONTRACTOR NEEDS A DEVICE WHICH WILL HELP THE MANNUAL PAINTER TO PAINT THE WALLS OF TALL BUILDING FROM OUTSIDE TO AVOID THE RISK OF ACCIDENTS.
 
-# 2.1 QUESTION AND ANSWER
+# 1.1 QUESTION AND ANSWER
 |S.N|Question|Answer|Objective|Function|Constraint|
 |---|--------|------|---------|--------|----------|
 |01|For which kind of machine your are looking for?|A device to paint.|Yes|--|--|
